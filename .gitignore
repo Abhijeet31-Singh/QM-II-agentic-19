@@ -2,6 +2,7 @@
 *.vrp
 *.tsp
 *.dat
+orders.csv
 *.csv
 *.tsv
 *.xlsx
@@ -16,19 +17,30 @@ NOTE.md
 PROBLEM_STATEMENT.md
 MANDATORY_PROJECT_REQUIREMENTS.md
 
-# Python environments and generated files
+# Virtual environments
 .venv/
 venv/
 env/
 ENV/
 .virtualenv/
 .conda/
+
+# Python cache and artifacts
 __pycache__/
 *.py[cod]
 *$py.class
 *.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+coverage/
+htmlcov/
+dist/
+build/
 
-# Temporary files, test outputs, logs, and benchmark results
+# Temporary, test, log, and benchmark outputs
 *.tmp
 *.temp
 *.bak
@@ -42,17 +54,10 @@ Thumbs.db
 test-output/
 test-results/
 .test-output/
-coverage/
-htmlcov/
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
 logs/
 *.log
 *.prof
 *.profile
-*.coverage
-coverage.xml
 benchmark-results/
 benchmark_results/
 results/
@@ -61,7 +66,7 @@ result*.json
 *_benchmark*.csv
 *.benchmark.*
 
-# Secrets and credentials
+# Environment variables, credentials, and secrets
 .env
 .env.*
 !.env.example
